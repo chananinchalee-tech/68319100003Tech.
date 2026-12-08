@@ -1,0 +1,6 @@
+{
+  "name": "รหัสนักศึกษา_test",
+  "description": "ระบบจัดการสต็อกและคลังสินค้า (Inventory Management System) แบบ Real-time รองรับการสแกน Barcode/QR Code บันทึกรับเข้า-เบิกจ่าย และแจ้งเตือนสินค้าใกล้หมด",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
